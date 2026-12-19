@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سياسة الخصوصية — IVORY</title>
+<style>
+ :root{--ink:#1f1b16;--muted:#6b6253;--line:#e6dcc8;--bg:#fffdf7;--soft:#f8f4ea;
+       --brand:#123c33;--accent:#b08032}
+ *{box-sizing:border-box}
+ body{margin:0;padding:32px 20px 80px;background:var(--bg);color:var(--ink);
+      font:16px/1.85 "Segoe UI",Tahoma,system-ui,sans-serif}
+ main{max-width:760px;margin:0 auto}
+ .brand{display:flex;align-items:baseline;gap:10px;padding-bottom:18px;
+        border-bottom:3px solid var(--accent);margin-bottom:28px}
+ .mark{font:700 30px/1 system-ui;letter-spacing:.14em;color:var(--brand);direction:ltr}
+ .brand span{font-size:14px;color:var(--muted)}
+ h1{font-size:25px;margin:0 0 6px;color:var(--brand)}
+ h2{font-size:19px;margin:34px 0 10px;color:var(--brand)}
+ h3{font-size:16px;margin:24px 0 8px}
+ table{border-collapse:collapse;width:100%;margin:14px 0;font-size:14.5px}
+ th,td{border:1px solid var(--line);padding:9px 11px;text-align:right;vertical-align:top}
+ th{background:var(--soft)}
+ code{background:var(--soft);padding:1px 5px;border-radius:4px;font-size:.92em}
+ ul{padding-right:22px} li{margin:5px 0}
+ hr{border:0;border-top:1px solid var(--line);margin:34px 0}
+ @media (prefers-color-scheme:dark){
+   :root{--ink:#f2efe6;--muted:#b9b0a0;--line:#3a352c;--bg:#17150f;--soft:#211e17;
+         --brand:#e9e2d2;--accent:#c79a4e}
+ }
+</style></head><body><main>
+<div class="brand"><span class="mark">IVORY</span><span>فواتير المنظومة</span></div>
+<h1>سياسة الخصوصية — إضافة «IVORY — فواتير المنظومة»</h1>
+<p>آخر تحديث: 17 ديسمبر 2026</p>
+<h2>الخلاصة في سطر</h2>
+<p><strong>لا تُجمَع بيانات، ولا تُرسَل إلى أي خادم لنا.</strong> كل ما تفعله الإضافة
+يقع داخل متصفّحك، وبينك وبين بوابة الفاتورة الإلكترونية المصرية.</p>
+<p>وثمّة اتصال واحد آخر، <strong>لا يحمل أيًّا من بياناتك</strong>: تنزيل شجرة تصنيفات
+GPC من GS1 عند الضغط على «تحديث من GS1». تفصيله أدناه.</p>
+<h2>ما تصل إليه الإضافة</h2>
+<table>
+<thead>
+<tr>
+<th>ما تصل إليه</th>
+<th>لماذا</th>
+<th>إلى أين يذهب</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ملف الشيت المختار</td>
+<td>ليُقرأ ويُحوَّل إلى مسوّدات</td>
+<td>يُقرأ في المتصفّح ولا يُرفَع إلى أي مكان</td>
+</tr>
+<tr>
+<td>جلستك المفتوحة على بوابة الفاتورة</td>
+<td>لقراءة بيانات شركتك وأكوادك ومستنداتك، وإنشاء المسوّدات وطلبات التكويد</td>
+<td>إلى بوابة الفاتورة الإلكترونية فقط</td>
+</tr>
+<tr>
+<td>بيانات المشتري المكتوبة</td>
+<td>كي لا تُكتب في كل مرة</td>
+<td><code>chrome.storage</code> داخل متصفّحك وحده</td>
+</tr>
+<tr>
+<td><strong>بيانات مستنداتك المرفوعة</strong></td>
+<td>لبناء سجلّ «ما فُوتر» الذي يمنع الفاتورة المكرّرة</td>
+<td><strong><code>chrome.storage</code> داخل متصفّحك وحده</strong></td>
+</tr>
+<tr>
+<td>موقع GS1 العامّ (عند طلبك التحديث)</td>
+<td>لتنزيل شجرة تصنيفات GPC</td>
+<td><strong>تنزيل فقط — لا يُرسَل إليه شيء عنك</strong></td>
+</tr>
+</tbody>
+</table>
+<h3>تفصيل سجلّ المستندات</h3>
+<p>لتحذيرك من فاتورة مكرّرة قبل رفعها، تقرأ الإضافة مستنداتك من البوابة
+وتحفظ عن كل مستند: <strong>رقمه الداخلي، وحالته، ونوعه، وتاريخه، ورقم أمر
+الشراء، وأكواد أصنافه وكمياتها</strong>.</p>
+<ul>
+<li>يُحفَظ في <code>chrome.storage.local</code> — <strong>داخل متصفّحك وحده</strong>.</li>
+<li>لا يُرسَل إلى أي جهة. لا خادم لنا يستقبله.</li>
+<li>يُحذَف كله عند إزالة الإضافة.</li>
+<li>لا يُبنى إلا عند الضغط على «تحديث السجلّ».</li>
+</ul>
+<h2>ما لا تفعله الإضافة</h2>
+<ul>
+<li><strong>لا ترسل بياناتك إلى خوادمنا</strong> — لا خادم لنا أصلًا في هذا المسار.</li>
+<li><strong>لا تجمع إحصاءات ولا تتبّعًا</strong> — لا Google Analytics ولا ما يشبهه.</li>
+<li><strong>لا تبيع بيانات ولا تشاركها</strong> مع أي طرف ثالث.</li>
+<li><strong>لا تقرأ صفحات أخرى.</strong> صلاحيتها محصورة في نطاقَي البوابة
+  (<code>invoicing.eta.gov.eg</code> و<code>api-portal.invoicing.eta.gov.eg</code>)، ولا تعمل
+  على أي موقع آخر. ونطاق GS1 إذنٌ <strong>اختياري</strong> لا يُطلَب إلا عند ضغطك
+  «تحديث من GS1»، ويمكنك سحبه من إعدادات الإضافة في أي وقت.</li>
+<li><strong>لا توقّع ولا ترسل فواتير.</strong> تُنشئ <strong>مسوّدات</strong> فقط، والتوقيع والإرسال
+  يبقيان فعلًا بشريًا داخل البوابة.</li>
+</ul>
+<h2>تحديث شجرة التصنيفات من GS1</h2>
+<p>تصنيفات GPC — التي يُعلَّق عليها كود الصنف — تنشرها GS1 مرّتين في
+السنة. والإضافة تأتي بنسخة مرفقة، وتعرض تاريخها تحت حقل التصنيف.</p>
+<p>وعند الضغط على <strong>«تحديث من GS1»</strong>:</p>
+<ul>
+<li>يطلب كروم إذنك للوصول إلى <code>gpc-api.gs1.org</code> — ولا يُطلَب قبل ذلك.</li>
+<li>تُنزَّل الشجرة من واجهة GS1 العامّة، <strong>بلا مفتاح ولا تسجيل دخول</strong>.</li>
+<li><strong>لا يُرسَل أي شيء عنك</strong>: لا رقمك الضريبي، ولا أصنافك، ولا ما بحثت
+  عنه. النداء تنزيلٌ لملفٍّ عامّ، ولا يحمل معه شيئًا.</li>
+<li>تُحفَظ النتيجة في <code>chrome.storage.local</code> داخل متصفّحك.</li>
+</ul>
+<p>ولا يحدث هذا تلقائيًا: الزرّ وحده يبدؤه.</p>
+<h2>الترجمة تعمل على جهازك</h2>
+<p>لتقترح اسمًا عربيًا للصنف عند التكويد، تستعمل الإضافة <strong>مترجم كروم
+المدمج</strong> (Chrome Translator API).</p>
+<ul>
+<li>يعمل <strong>على جهازك</strong>، ويُحمَّل نموذجه مرة واحدة من كروم نفسه.</li>
+<li><strong>أسماء منتجاتك لا تخرج من الجهاز</strong>، ولا تمرّ بأي خدمة ترجمة خارجية.</li>
+<li>لا مفتاح خدمة ولا حساب ولا تكلفة.</li>
+<li>الترجمة الآلية تُخطئ أحيانًا، فتُعرَض لك مُعلَّمة وقابلة للتعديل قبل
+  الإرسال.</li>
+</ul>
+<h2>ما تكتبه الإضافة على حسابك — بأمرك وحدك</h2>
+<p>الإضافة تكتب على حسابك في موضعين، وكلاهما لا يحدث إلا بضغطة منك:</p>
+<ol>
+<li><strong>مسوّدات الفواتير</strong> — مسوّدة لا تُرسَل ولا تُوقَّع.</li>
+<li><strong>طلبات تكويد الأصناف</strong> — طلب يُسجَّل على السجلّ الضريبي ويبقى «تحت
+   المراجعة» حتى تعتمده المنظومة.</li>
+</ol>
+<p>ولا شيء من هذين يحدث تلقائيًا، ولا في الخلفية، ولا بلا عرضٍ لما سيُرسَل
+قبل إرساله.</p>
+<h2>توكن الجلسة</h2>
+<p>لإنشاء المسوّدات تحتاج الإضافة إلى توكن جلستك المفتوحة على البوابة.
+وتعامُلها معه محدَّد بثلاثة قيود مكتوبة في الكود:</p>
+<ol>
+<li><strong>يُقرأ وقت النداء ويُستعمل فورًا.</strong> لا يُخزَّن في أي مكان — لا في
+   <code>chrome.storage</code> ولا في متغيّر دائم.</li>
+<li><strong>لا يُرسَل إلى أي جهة</strong> غير بوابة الفاتورة نفسها.</li>
+<li><strong>لا يُكتب في أي سجلّ</strong> ولا يظهر في رسائل الأخطاء.</li>
+</ol>
+<h2>الأذونات ولماذا</h2>
+<table>
+<thead>
+<tr>
+<th>الإذن</th>
+<th>لماذا</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>storage</code></td>
+<td>حفظ بيانات المشتري وسجلّ المستندات داخل متصفّحك. <strong>لا يُحفَظ فيه توكن ولا بيانات اعتماد.</strong></td>
+</tr>
+<tr>
+<td><code>activeTab</code></td>
+<td>التأكّد من أن التبويب المفتوح هو بوابة الفاتورة قبل إرسال أي رسالة إليه.</td>
+</tr>
+<tr>
+<td><code>invoicing.eta.gov.eg</code></td>
+<td>جوهر عمل الإضافة: تعمل داخل صفحة البوابة.</td>
+</tr>
+<tr>
+<td><code>api-portal.invoicing.eta.gov.eg</code></td>
+<td>واجهة البوابة التي تُقرأ منها البيانات وتُنشأ عبرها المسوّدات.</td>
+</tr>
+</tbody>
+</table>
+<h2>بياناتك ملكك</h2>
+<ul>
+<li>كل ما تحفظه الإضافة يعيش في متصفّحك، ويُحذَف بإزالتها.</li>
+<li>لا نملك نسخة منه، فلا يوجد ما نحذفه نحن.</li>
+<li>لا حساب عندنا، ولا تسجيل دخول، ولا بريد نطلبه.</li>
+</ul>
+<h2>التواصل</h2>
+<p id="contact" style="background:var(--soft);border-inline-start:3px solid var(--accent);
+   padding:12px 14px;border-radius:0 8px 8px 0">
+  <b>بريد التواصل:</b>
+  <span style="color:#9b1c1c">[ضعي البريد هنا قبل نشر الإضافة]</span>
+</p>
+
+<h2>التغييرات على هذه السياسة</h2>
+<p>أي تغيير يظهر في هذا الملف وفي تاريخ «آخر تحديث» أعلاه. وإن تغيّرت
+طبيعة ما تصل إليه الإضافة، يُذكَر الفرق صراحةً لا في العموم.</p>
+</main></body></html>
